@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/USERNAME/KTT-HUB/main/KTT.lua"))()
